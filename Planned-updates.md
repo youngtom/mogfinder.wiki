@@ -1,0 +1,6 @@
+* Connected realm support
+* Item search
+* Better navigation for mogslot pages
+* Render 360 spins
+* BNet oAuth integration
+* Profile management page
