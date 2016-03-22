@@ -4,3 +4,4 @@
 * Render 360 spins
 * BNet oAuth integration
 * Profile management page (character deletion, quest data refresh, etc)
+* Missing display auction search
