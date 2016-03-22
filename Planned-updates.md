@@ -5,3 +5,4 @@
 * BNet oAuth integration
 * Profile management page (character deletion, quest data refresh, etc)
 * Missing display auction search
+* Faction restriction flagging + filtering
