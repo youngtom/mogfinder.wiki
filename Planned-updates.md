@@ -7,3 +7,4 @@
 * Missing display auction search
 * Faction restriction flagging + filtering
 * Item display detail page
+* Character filter on item overview page
