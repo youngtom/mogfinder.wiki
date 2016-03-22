@@ -3,7 +3,7 @@
 * Better navigation for mogslot pages
 * Render 360 spins
 * BNet oAuth integration
-* Profile management page (character deletion, quest data refresh, etc)
+* Profile management page (character deletion, manual quest data refresh, etc)
 * Missing display auction search
 * Faction restriction flagging + filtering
 * Item display detail page
