@@ -1,5 +1,5 @@
 * Connected realm support
-* ~Item search~ ___Added 3/24/2016___
+* ~Item search~ _Added 3/24/2016_
 * Better navigation for mogslot pages
 * Render 360 spins
 * BNet oAuth integration
