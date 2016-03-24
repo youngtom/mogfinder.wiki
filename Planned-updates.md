@@ -8,3 +8,4 @@
 * Faction restriction flagging + filtering
 * Item display detail page
 * Character filter on item overview page
+* Item sets
