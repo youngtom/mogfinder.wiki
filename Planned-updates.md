@@ -5,7 +5,7 @@
 * BNet oAuth integration
 * Profile management page (character deletion, manual quest data refresh, etc)
 * Missing display auction search
-* Faction restriction flagging + filtering
+* ~~Faction restriction flagging + filtering~~ _Added 3/25/3016_
 * Item display detail page
 * Character filter on item overview page
 * Item sets
