@@ -6,6 +6,6 @@
 * Profile management page (character deletion, manual quest data refresh, etc)
 * ~~Missing display auction search~~ _Added 4/16/2016_
 * ~~Faction restriction flagging + filtering~~ _Added 3/25/3016_
-* Item display detail page
+* ~~Item display detail page~~ _Added 4/16/2016_
 * Character filter on item overview page
 * Item sets
